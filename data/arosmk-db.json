@@ -1,0 +1,359 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "nama": "Drs. H. Ahmad Fauzi, M.Pd.",
+      "role": "admin",
+      "username": "admin",
+      "password": "123",
+      "createdAt": "2026-11-29T14:43:23.207Z"
+    },
+    {
+      "id": "usr-guru-1",
+      "nama": "Budi Santoso, S.Kom.",
+      "role": "guru",
+      "username": "budi",
+      "password": "123",
+      "createdAt": "2026-11-29T14:43:23.207Z"
+    },
+    {
+      "id": "usr-guru-2",
+      "nama": "Siti Aminah, S.Pd.",
+      "role": "guru",
+      "username": "siti",
+      "password": "123",
+      "createdAt": "2026-11-29T14:43:23.207Z"
+    }
+  ],
+  "profil": {
+    "namaSekolah": "SMK Negeri 1 Nusantara",
+    "namaKepalaSekolah": "Drs. H. Ahmad Fauzi, M.Pd.",
+    "nuptk": "197504122000031004",
+    "npsn": "20219283",
+    "akreditasi": "A",
+    "kurikulum": "Kurikulum Merdeka",
+    "kodePos": "40115",
+    "alamatSekolah": "Jl. Pendidikan No. 45, Kota Bandung, Jawa Barat",
+    "telp": "(022) 4231890",
+    "logoBase64": ""
+  },
+  "siswa": [
+    {
+      "id": "sis-1",
+      "namaSiswa": "Aditya Pratama",
+      "jenisKelamin": "Laki-laki",
+      "tingkat": "X",
+      "jurusan": "PPLG",
+      "nomorKelas": "1",
+      "kelas": "X PPLG 1"
+    },
+    {
+      "id": "sis-2",
+      "namaSiswa": "Bunga Citra Lestari",
+      "jenisKelamin": "Perempuan",
+      "tingkat": "X",
+      "jurusan": "PPLG",
+      "nomorKelas": "1",
+      "kelas": "X PPLG 1"
+    },
+    {
+      "id": "sis-3",
+      "namaSiswa": "Cahya Ramadhan",
+      "jenisKelamin": "Laki-laki",
+      "tingkat": "X",
+      "jurusan": "PPLG",
+      "nomorKelas": "1",
+      "kelas": "X PPLG 1"
+    },
+    {
+      "id": "sis-4",
+      "namaSiswa": "Dewi Anggraini",
+      "jenisKelamin": "Perempuan",
+      "tingkat": "X",
+      "jurusan": "AKL",
+      "nomorKelas": "1",
+      "kelas": "X AKL 1"
+    },
+    {
+      "id": "sis-5",
+      "namaSiswa": "Eko Wijaya",
+      "jenisKelamin": "Laki-laki",
+      "tingkat": "X",
+      "jurusan": "AKL",
+      "nomorKelas": "1",
+      "kelas": "X AKL 1"
+    },
+    {
+      "id": "sis-6",
+      "namaSiswa": "Fitri Handayani",
+      "jenisKelamin": "Perempuan",
+      "tingkat": "XI",
+      "jurusan": "MP",
+      "nomorKelas": "1",
+      "kelas": "XI MP 1"
+    },
+    {
+      "id": "sis-7",
+      "namaSiswa": "Gilang Mahendra",
+      "jenisKelamin": "Laki-laki",
+      "tingkat": "XI",
+      "jurusan": "PPLG",
+      "nomorKelas": "2",
+      "kelas": "XI PPLG 2"
+    },
+    {
+      "id": "sis-8",
+      "namaSiswa": "Hana Permata Sari",
+      "jenisKelamin": "Perempuan",
+      "tingkat": "XII",
+      "jurusan": "AKL",
+      "nomorKelas": "1",
+      "kelas": "XII AKL 1"
+    }
+  ],
+  "guru": [
+    {
+      "id": "gur-1",
+      "namaGuru": "Budi Santoso, S.Kom.",
+      "jenisKelamin": "Laki-laki",
+      "guruMataPelajaran": "Pemrograman Web & Perangkat Bergerak"
+    },
+    {
+      "id": "gur-2",
+      "namaGuru": "Rina Kusumawati, S.E.",
+      "jenisKelamin": "Perempuan",
+      "guruMataPelajaran": "Akuntansi Keuangan"
+    },
+    {
+      "id": "gur-3",
+      "namaGuru": "Siti Aminah, S.Pd.",
+      "jenisKelamin": "Perempuan",
+      "guruMataPelajaran": "Bahasa Indonesia"
+    }
+  ],
+  "mapel": [
+    {
+      "id": "mpl-1",
+      "kodeMapel": "PWPB-01",
+      "pelajaran": "Pemrograman Web & Perangkat Bergerak"
+    },
+    {
+      "id": "mpl-2",
+      "kodeMapel": "BIN-02",
+      "pelajaran": "Bahasa Indonesia"
+    },
+    {
+      "id": "mpl-3",
+      "kodeMapel": "AKK-03",
+      "pelajaran": "Akuntansi Keuangan"
+    }
+  ],
+  "kelasRombel": [
+    {
+      "id": "kls-1",
+      "kodeKelas": "X-PPLG-1",
+      "kelas": "X PPLG 1",
+      "rombel": "PPLG 1"
+    },
+    {
+      "id": "kls-2",
+      "kodeKelas": "X-AKL-1",
+      "kelas": "X AKL 1",
+      "rombel": "AKL 1"
+    },
+    {
+      "id": "kls-3",
+      "kodeKelas": "XI-MP-1",
+      "kelas": "XI MP 1",
+      "rombel": "MP 1"
+    },
+    {
+      "id": "kls-4",
+      "kodeKelas": "XI-PPLG-2",
+      "kelas": "XI PPLG 2",
+      "rombel": "PPLG 2"
+    },
+    {
+      "id": "kls-5",
+      "kodeKelas": "XII-AKL-1",
+      "kelas": "XII AKL 1",
+      "rombel": "AKL 1"
+    }
+  ],
+  "guruMapel": [
+    {
+      "id": "gm-1",
+      "guruId": "gur-1",
+      "namaGuru": "Budi Santoso, S.Kom.",
+      "jenisKelamin": "Laki-laki",
+      "guruMataPelajaran": "Pemrograman Web & Perangkat Bergerak",
+      "kodeMapel": "PWPB-01",
+      "kelas": "X PPLG 1",
+      "tugasTambahan": "Wali Kelas X PPLG 1"
+    },
+    {
+      "id": "gm-2",
+      "guruId": "gur-1",
+      "namaGuru": "Budi Santoso, S.Kom.",
+      "jenisKelamin": "Laki-laki",
+      "guruMataPelajaran": "Pemrograman Web & Perangkat Bergerak",
+      "kodeMapel": "PWPB-01",
+      "kelas": "XI PPLG 2",
+      "tugasTambahan": "Kepala Lab Komputer"
+    },
+    {
+      "id": "gm-3",
+      "guruId": "gur-3",
+      "namaGuru": "Siti Aminah, S.Pd.",
+      "jenisKelamin": "Perempuan",
+      "guruMataPelajaran": "Bahasa Indonesia",
+      "kodeMapel": "BIN-02",
+      "kelas": "X PPLG 1",
+      "tugasTambahan": "Pembina OSIS"
+    },
+    {
+      "id": "gm-4",
+      "guruId": "gur-3",
+      "namaGuru": "Siti Aminah, S.Pd.",
+      "jenisKelamin": "Perempuan",
+      "guruMataPelajaran": "Bahasa Indonesia",
+      "kodeMapel": "BIN-02",
+      "kelas": "X AKL 1",
+      "tugasTambahan": "-"
+    }
+  ],
+  "waliKelas": [
+    {
+      "id": "wk-1",
+      "guruId": "gur-1",
+      "namaGuru": "Budi Santoso, S.Kom.",
+      "jenisKelamin": "Laki-laki",
+      "guruMataPelajaran": "Pemrograman Web & Perangkat Bergerak",
+      "kodeKelas": "X-PPLG-1",
+      "rombel": "PPLG 1",
+      "kelas": "X PPLG 1",
+      "tugasTambahan": "Wali Kelas X PPLG 1"
+    },
+    {
+      "id": "wk-2",
+      "guruId": "gur-2",
+      "namaGuru": "Rina Kusumawati, S.E.",
+      "jenisKelamin": "Perempuan",
+      "guruMataPelajaran": "Akuntansi Keuangan",
+      "kodeKelas": "X-AKL-1",
+      "rombel": "AKL 1",
+      "kelas": "X AKL 1",
+      "tugasTambahan": "Wali Kelas X AKL 1"
+    }
+  ],
+  "jurnal": [
+    {
+      "id": "jrn-1",
+      "guruId": "gur-1",
+      "namaGuru": "Budi Santoso, S.Kom.",
+      "hariTanggal": "Senin, 2026-11-23",
+      "kelas": "X PPLG 1",
+      "mataPelajaran": "Pemrograman Web & Perangkat Bergerak",
+      "jamKe": "1 - 4",
+      "capaianPembelajaran": "Peserta didik mampu merancang antarmuka web responsif berbasis komponen.",
+      "tujuanPembelajaran": "Siswa dapat membangun layout Flexbox dan CSS Grid dengan struktur HTML semantik.",
+      "kbm": "Diskusi kelompok, demonstrasi kode langsung, dan praktik penyusunan halaman profil sekolah.",
+      "refleksiAsesmen": "Sebagian besar siswa aktif; 2 siswa membutuhkan pendampingan tata letak grid.",
+      "siswaTidakHadir": "Cahya Ramadhan (Ijin)"
+    }
+  ],
+  "kktp": [
+    {
+      "id": "2026/2027__Ganjil__X PPLG 1__Pemrograman Web & Perangkat Bergerak",
+      "tahunPelajaran": "2026/2027",
+      "semester": "Ganjil",
+      "kelas": "X PPLG 1",
+      "mapel": "Pemrograman Web & Perangkat Bergerak",
+      "kktpMin": 75,
+      "intervalPerluBimbingan": "0 - 60",
+      "intervalCukup": "61 - 74",
+      "intervalBaik": "75 - 88",
+      "intervalSangatBaik": "89 - 100",
+      "deskripsiCapaian": "perancangan dan pengembangan antarmuka web responsif serta logika pemrograman dasar"
+    }
+  ],
+  "nilai": [
+    {
+      "id": "2026/2027__Ganjil__X PPLG 1__Pemrograman Web & Perangkat Bergerak__sis-1",
+      "tahunPelajaran": "2026/2027",
+      "semester": "Ganjil",
+      "kelas": "X PPLG 1",
+      "mapel": "Pemrograman Web & Perangkat Bergerak",
+      "guruNama": "Budi Santoso, S.Kom.",
+      "siswaId": "sis-1",
+      "namaSiswa": "Aditya Pratama",
+      "sumatif1": 86,
+      "sumatif1Saved": true,
+      "sumatif2": 88,
+      "sumatif2Saved": true,
+      "sumatif3": 84,
+      "sumatif3Saved": true,
+      "sts": 85,
+      "stsSaved": true,
+      "sas": 89,
+      "sasSaved": true,
+      "nilaiSisipan": 85.5,
+      "capaianSisipan": "Menunjukkan penguasaan yang baik dalam perancangan dan pengembangan antarmuka web responsif serta logika pemrograman dasar.",
+      "nilaiAkhir": 86.5,
+      "capaianAkhir": "Menunjukkan penguasaan yang baik dalam perancangan dan pengembangan antarmuka web responsif serta logika pemrograman dasar."
+    },
+    {
+      "id": "2026/2027__Ganjil__X PPLG 1__Pemrograman Web & Perangkat Bergerak__sis-2",
+      "tahunPelajaran": "2026/2027",
+      "semester": "Ganjil",
+      "kelas": "X PPLG 1",
+      "mapel": "Pemrograman Web & Perangkat Bergerak",
+      "guruNama": "Budi Santoso, S.Kom.",
+      "siswaId": "sis-2",
+      "namaSiswa": "Bunga Citra Lestari",
+      "sumatif1": 92,
+      "sumatif1Saved": true,
+      "sumatif2": 90,
+      "sumatif2Saved": true,
+      "sumatif3": 94,
+      "sumatif3Saved": true,
+      "sts": 91,
+      "stsSaved": true,
+      "sas": 93,
+      "sasSaved": true,
+      "nilaiSisipan": 91.5,
+      "capaianSisipan": "Menunjukkan penguasaan sangat baik dan konsisten dalam perancangan dan pengembangan antarmuka web responsif serta logika pemrograman dasar.",
+      "nilaiAkhir": 92,
+      "capaianAkhir": "Menunjukkan penguasaan sangat baik dan konsisten dalam perancangan dan pengembangan antarmuka web responsif serta logika pemrograman dasar."
+    }
+  ],
+  "absensi": [
+    {
+      "id": "2026-11-28__X PPLG 1__sis-1",
+      "tanggal": "2026-11-28",
+      "kelas": "X PPLG 1",
+      "siswaId": "sis-1",
+      "namaSiswa": "Aditya Pratama",
+      "status": "Hadir",
+      "keterangan": "-"
+    },
+    {
+      "id": "2026-11-28__X PPLG 1__sis-2",
+      "tanggal": "2026-11-28",
+      "kelas": "X PPLG 1",
+      "siswaId": "sis-2",
+      "namaSiswa": "Bunga Citra Lestari",
+      "status": "Hadir",
+      "keterangan": "-"
+    },
+    {
+      "id": "2026-11-28__X PPLG 1__sis-3",
+      "tanggal": "2026-11-28",
+      "kelas": "X PPLG 1",
+      "siswaId": "sis-3",
+      "namaSiswa": "Cahya Ramadhan",
+      "status": "Ijin",
+      "keterangan": "Keperluan keluarga"
+    }
+  ]
+}

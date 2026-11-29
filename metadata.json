@@ -1,0 +1,8 @@
+{
+  "name": "AroSMK — Aplikasi Rapor Online SMK",
+  "description": "Aplikasi Rapor Online",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
